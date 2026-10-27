@@ -1,0 +1,16 @@
+{
+  "@@locale": "fr",
+  "appName": "Scantik",
+  "homeTitle": "Mes documents",
+  "homeEmptyTitle": "Aucun document pour l'instant",
+  "homeEmptyBody": "Appuyez sur « Scanner » pour transformer votre premier document en PDF.",
+  "scanAction": "Scanner",
+  "scanComingSoon": "Le scan sera disponible à la prochaine phase.",
+  "settingsTitle": "Paramètres",
+  "settingsLanguage": "Langue",
+  "languageSystem": "Automatique (langue du téléphone)",
+  "settingsTheme": "Thème",
+  "themeSystem": "Automatique",
+  "themeLight": "Clair",
+  "themeDark": "Sombre"
+}

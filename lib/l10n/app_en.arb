@@ -1,0 +1,16 @@
+{
+  "@@locale": "en",
+  "appName": "Scantik",
+  "homeTitle": "My documents",
+  "homeEmptyTitle": "No documents yet",
+  "homeEmptyBody": "Tap “Scan” to turn your first document into a PDF.",
+  "scanAction": "Scan",
+  "scanComingSoon": "Scanning will be available in the next phase.",
+  "settingsTitle": "Settings",
+  "settingsLanguage": "Language",
+  "languageSystem": "Automatic (phone language)",
+  "settingsTheme": "Theme",
+  "themeSystem": "Automatic",
+  "themeLight": "Light",
+  "themeDark": "Dark"
+}
