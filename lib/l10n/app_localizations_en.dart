@@ -28,6 +28,21 @@ class AppLocalizationsEn extends AppLocalizations {
   String get scanComingSoon => 'Scanning will be available in the next phase.';
 
   @override
+  String pagesCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count pages',
+      one: '1 page',
+      zero: 'No pages',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get deleteAction => 'Delete';
+
+  @override
   String get settingsTitle => 'Settings';
 
   @override

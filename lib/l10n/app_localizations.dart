@@ -134,6 +134,18 @@ abstract class AppLocalizations {
   /// **'Le scan sera disponible à la prochaine phase.'**
   String get scanComingSoon;
 
+  /// No description provided for @pagesCount.
+  ///
+  /// In fr, this message translates to:
+  /// **'{count, plural, =0{Aucune page} =1{1 page} other{{count} pages}}'**
+  String pagesCount(int count);
+
+  /// No description provided for @deleteAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Supprimer'**
+  String get deleteAction;
+
   /// No description provided for @settingsTitle.
   ///
   /// In fr, this message translates to:
