@@ -119,7 +119,7 @@ abstract class AppLocalizations {
   /// No description provided for @homeEmptyBody.
   ///
   /// In fr, this message translates to:
-  /// **'Appuyez sur « Scanner » pour transformer votre premier document en PDF.'**
+  /// **'Appuyez sur « Scanner » pour photographier un document ou importer des photos de votre galerie.'**
   String get homeEmptyBody;
 
   /// No description provided for @scanAction.
@@ -128,23 +128,89 @@ abstract class AppLocalizations {
   /// **'Scanner'**
   String get scanAction;
 
-  /// No description provided for @scanComingSoon.
-  ///
-  /// In fr, this message translates to:
-  /// **'Le scan sera disponible à la prochaine phase.'**
-  String get scanComingSoon;
-
   /// No description provided for @pagesCount.
   ///
   /// In fr, this message translates to:
   /// **'{count, plural, =0{Aucune page} =1{1 page} other{{count} pages}}'**
   String pagesCount(int count);
 
+  /// No description provided for @pageNumber.
+  ///
+  /// In fr, this message translates to:
+  /// **'Page {number}'**
+  String pageNumber(int number);
+
   /// No description provided for @deleteAction.
   ///
   /// In fr, this message translates to:
   /// **'Supprimer'**
   String get deleteAction;
+
+  /// No description provided for @deletePageTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Supprimer cette page ?'**
+  String get deletePageTitle;
+
+  /// No description provided for @deletePageBody.
+  ///
+  /// In fr, this message translates to:
+  /// **'La page {number} sera supprimée définitivement.'**
+  String deletePageBody(int number);
+
+  /// No description provided for @deleteLastPageBody.
+  ///
+  /// In fr, this message translates to:
+  /// **'C\'est la dernière page : le document sera supprimé avec elle.'**
+  String get deleteLastPageBody;
+
+  /// No description provided for @pageOfTotal.
+  ///
+  /// In fr, this message translates to:
+  /// **'Page {current} / {total}'**
+  String pageOfTotal(int current, int total);
+
+  /// No description provided for @addPagesAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ajouter des pages'**
+  String get addPagesAction;
+
+  /// No description provided for @renameAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Renommer'**
+  String get renameAction;
+
+  /// No description provided for @renameDialogTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Renommer le document'**
+  String get renameDialogTitle;
+
+  /// No description provided for @documentNameLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nom du document'**
+  String get documentNameLabel;
+
+  /// No description provided for @documentNotFound.
+  ///
+  /// In fr, this message translates to:
+  /// **'Document introuvable'**
+  String get documentNotFound;
+
+  /// No description provided for @cancelAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Annuler'**
+  String get cancelAction;
+
+  /// No description provided for @saveAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Enregistrer'**
+  String get saveAction;
 
   /// No description provided for @settingsTitle.
   ///

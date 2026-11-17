@@ -19,13 +19,10 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get homeEmptyBody =>
-      'Appuyez sur « Scanner » pour transformer votre premier document en PDF.';
+      'Appuyez sur « Scanner » pour photographier un document ou importer des photos de votre galerie.';
 
   @override
   String get scanAction => 'Scanner';
-
-  @override
-  String get scanComingSoon => 'Le scan sera disponible à la prochaine phase.';
 
   @override
   String pagesCount(int count) {
@@ -40,7 +37,50 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String pageNumber(int number) {
+    return 'Page $number';
+  }
+
+  @override
   String get deleteAction => 'Supprimer';
+
+  @override
+  String get deletePageTitle => 'Supprimer cette page ?';
+
+  @override
+  String deletePageBody(int number) {
+    return 'La page $number sera supprimée définitivement.';
+  }
+
+  @override
+  String get deleteLastPageBody =>
+      'C\'est la dernière page : le document sera supprimé avec elle.';
+
+  @override
+  String pageOfTotal(int current, int total) {
+    return 'Page $current / $total';
+  }
+
+  @override
+  String get addPagesAction => 'Ajouter des pages';
+
+  @override
+  String get renameAction => 'Renommer';
+
+  @override
+  String get renameDialogTitle => 'Renommer le document';
+
+  @override
+  String get documentNameLabel => 'Nom du document';
+
+  @override
+  String get documentNotFound => 'Document introuvable';
+
+  @override
+  String get cancelAction => 'Annuler';
+
+  @override
+  String get saveAction => 'Enregistrer';
 
   @override
   String get settingsTitle => 'Paramètres';

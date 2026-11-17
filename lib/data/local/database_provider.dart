@@ -16,3 +16,15 @@ final documentRepositoryProvider = Provider<DocumentRepository>((ref) {
 final documentsProvider = StreamProvider<List<ScanDocument>>((ref) {
   return ref.watch(documentRepositoryProvider).watchAll();
 });
+
+/// Un document précis (null s'il n'existe plus).
+final documentProvider =
+    StreamProvider.autoDispose.family<ScanDocument?, int>((ref, id) {
+  return ref.watch(documentRepositoryProvider).watchDocument(id);
+});
+
+/// Les pages d'un document, dans l'ordre.
+final pagesProvider =
+    StreamProvider.autoDispose.family<List<ScanPage>, int>((ref, documentId) {
+  return ref.watch(documentRepositoryProvider).watchPages(documentId);
+});

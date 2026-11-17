@@ -3,9 +3,8 @@
   "appName": "Scantik",
   "homeTitle": "Mes documents",
   "homeEmptyTitle": "Aucun document pour l'instant",
-  "homeEmptyBody": "Appuyez sur « Scanner » pour transformer votre premier document en PDF.",
+  "homeEmptyBody": "Appuyez sur « Scanner » pour photographier un document ou importer des photos de votre galerie.",
   "scanAction": "Scanner",
-  "scanComingSoon": "Le scan sera disponible à la prochaine phase.",
   "pagesCount": "{count, plural, =0{Aucune page} =1{1 page} other{{count} pages}}",
   "@pagesCount": {
     "placeholders": {
@@ -14,7 +13,39 @@
       }
     }
   },
+  "pageNumber": "Page {number}",
+  "@pageNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
   "deleteAction": "Supprimer",
+  "deletePageTitle": "Supprimer cette page ?",
+  "deletePageBody": "La page {number} sera supprimée définitivement.",
+  "@deletePageBody": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteLastPageBody": "C'est la dernière page : le document sera supprimé avec elle.",
+  "pageOfTotal": "Page {current} / {total}",
+  "@pageOfTotal": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "addPagesAction": "Ajouter des pages",
+  "renameAction": "Renommer",
+  "renameDialogTitle": "Renommer le document",
+  "documentNameLabel": "Nom du document",
+  "documentNotFound": "Document introuvable",
+  "cancelAction": "Annuler",
+  "saveAction": "Enregistrer",
   "settingsTitle": "Paramètres",
   "settingsLanguage": "Langue",
   "languageSystem": "Automatique (langue du téléphone)",
