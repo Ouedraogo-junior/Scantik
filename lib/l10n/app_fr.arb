@@ -40,6 +40,76 @@
     }
   },
   "addPagesAction": "Ajouter des pages",
+  "exportAction": "Exporter en PDF",
+  "exportFileNameLabel": "Nom du fichier",
+  "pdfPageFormatLabel": "Format de page",
+  "pdfFormatA4": "A4",
+  "pdfFormatLetter": "Lettre",
+  "pdfFormatAuto": "Automatique",
+  "pdfQualityLabel": "Qualité",
+  "pdfQualityHigh": "Haute",
+  "pdfQualityMedium": "Moyenne",
+  "pdfQualityLow": "Basse",
+  "pdfQualityHighHint": "Images d'origine, netteté maximale, fichier plus lourd.",
+  "pdfQualityMediumHint": "Bon compromis entre netteté et poids.",
+  "pdfQualityLowHint": "Fichier le plus léger, un peu moins net.",
+  "shareAction": "Partager",
+  "creatingPdf": "Création du PDF…",
+  "exportFailed": "Le PDF n'a pas pu être créé.",
+  "pdfSaved": "PDF enregistré.",
+  "deleteDocumentTitle": "Supprimer ce document ?",
+  "deleteDocumentBody": "« {name} » et toutes ses pages seront supprimés définitivement.",
+  "@deleteDocumentBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "scanFailed": "Le scanner n'a pas pu démarrer. Il a besoin des services Google Play à jour sur le téléphone.",
+  "genericError": "Une erreur est survenue. Réessaie.",
+  "pdfEstimating": "Calcul de la taille estimée…",
+  "pdfEstimatedSize": "Taille estimée : environ {size}",
+  "@pdfEstimatedSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "fileSizeKb": "{value} Ko",
+  "@fileSizeKb": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "fileSizeMb": "{value} Mo",
+  "@fileSizeMb": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "searchAction": "Rechercher",
+  "searchHint": "Rechercher un document",
+  "closeSearchAction": "Fermer la recherche",
+  "clearAction": "Effacer",
+  "sortAction": "Trier",
+  "sortNewest": "Plus récents d'abord",
+  "sortOldest": "Plus anciens d'abord",
+  "sortNameAsc": "Nom (A → Z)",
+  "noSearchResults": "Aucun document ne correspond à « {query} ».",
+  "laterAction": "Plus tard",
+  "@noSearchResults": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
   "renameAction": "Renommer",
   "renameDialogTitle": "Renommer le document",
   "documentNameLabel": "Nom du document",

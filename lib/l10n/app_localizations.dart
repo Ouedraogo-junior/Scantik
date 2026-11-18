@@ -176,6 +176,216 @@ abstract class AppLocalizations {
   /// **'Ajouter des pages'**
   String get addPagesAction;
 
+  /// No description provided for @exportAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Exporter en PDF'**
+  String get exportAction;
+
+  /// No description provided for @exportFileNameLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nom du fichier'**
+  String get exportFileNameLabel;
+
+  /// No description provided for @pdfPageFormatLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Format de page'**
+  String get pdfPageFormatLabel;
+
+  /// No description provided for @pdfFormatA4.
+  ///
+  /// In fr, this message translates to:
+  /// **'A4'**
+  String get pdfFormatA4;
+
+  /// No description provided for @pdfFormatLetter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Lettre'**
+  String get pdfFormatLetter;
+
+  /// No description provided for @pdfFormatAuto.
+  ///
+  /// In fr, this message translates to:
+  /// **'Automatique'**
+  String get pdfFormatAuto;
+
+  /// No description provided for @pdfQualityLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Qualité'**
+  String get pdfQualityLabel;
+
+  /// No description provided for @pdfQualityHigh.
+  ///
+  /// In fr, this message translates to:
+  /// **'Haute'**
+  String get pdfQualityHigh;
+
+  /// No description provided for @pdfQualityMedium.
+  ///
+  /// In fr, this message translates to:
+  /// **'Moyenne'**
+  String get pdfQualityMedium;
+
+  /// No description provided for @pdfQualityLow.
+  ///
+  /// In fr, this message translates to:
+  /// **'Basse'**
+  String get pdfQualityLow;
+
+  /// No description provided for @pdfQualityHighHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Images d\'origine, netteté maximale, fichier plus lourd.'**
+  String get pdfQualityHighHint;
+
+  /// No description provided for @pdfQualityMediumHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bon compromis entre netteté et poids.'**
+  String get pdfQualityMediumHint;
+
+  /// No description provided for @pdfQualityLowHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Fichier le plus léger, un peu moins net.'**
+  String get pdfQualityLowHint;
+
+  /// No description provided for @shareAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Partager'**
+  String get shareAction;
+
+  /// No description provided for @creatingPdf.
+  ///
+  /// In fr, this message translates to:
+  /// **'Création du PDF…'**
+  String get creatingPdf;
+
+  /// No description provided for @exportFailed.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le PDF n\'a pas pu être créé.'**
+  String get exportFailed;
+
+  /// No description provided for @pdfSaved.
+  ///
+  /// In fr, this message translates to:
+  /// **'PDF enregistré.'**
+  String get pdfSaved;
+
+  /// No description provided for @deleteDocumentTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Supprimer ce document ?'**
+  String get deleteDocumentTitle;
+
+  /// No description provided for @deleteDocumentBody.
+  ///
+  /// In fr, this message translates to:
+  /// **'« {name} » et toutes ses pages seront supprimés définitivement.'**
+  String deleteDocumentBody(String name);
+
+  /// No description provided for @scanFailed.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le scanner n\'a pas pu démarrer. Il a besoin des services Google Play à jour sur le téléphone.'**
+  String get scanFailed;
+
+  /// No description provided for @genericError.
+  ///
+  /// In fr, this message translates to:
+  /// **'Une erreur est survenue. Réessaie.'**
+  String get genericError;
+
+  /// No description provided for @pdfEstimating.
+  ///
+  /// In fr, this message translates to:
+  /// **'Calcul de la taille estimée…'**
+  String get pdfEstimating;
+
+  /// No description provided for @pdfEstimatedSize.
+  ///
+  /// In fr, this message translates to:
+  /// **'Taille estimée : environ {size}'**
+  String pdfEstimatedSize(String size);
+
+  /// No description provided for @fileSizeKb.
+  ///
+  /// In fr, this message translates to:
+  /// **'{value} Ko'**
+  String fileSizeKb(String value);
+
+  /// No description provided for @fileSizeMb.
+  ///
+  /// In fr, this message translates to:
+  /// **'{value} Mo'**
+  String fileSizeMb(String value);
+
+  /// No description provided for @searchAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rechercher'**
+  String get searchAction;
+
+  /// No description provided for @searchHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rechercher un document'**
+  String get searchHint;
+
+  /// No description provided for @closeSearchAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Fermer la recherche'**
+  String get closeSearchAction;
+
+  /// No description provided for @clearAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Effacer'**
+  String get clearAction;
+
+  /// No description provided for @sortAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Trier'**
+  String get sortAction;
+
+  /// No description provided for @sortNewest.
+  ///
+  /// In fr, this message translates to:
+  /// **'Plus récents d\'abord'**
+  String get sortNewest;
+
+  /// No description provided for @sortOldest.
+  ///
+  /// In fr, this message translates to:
+  /// **'Plus anciens d\'abord'**
+  String get sortOldest;
+
+  /// No description provided for @sortNameAsc.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nom (A → Z)'**
+  String get sortNameAsc;
+
+  /// No description provided for @noSearchResults.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun document ne correspond à « {query} ».'**
+  String noSearchResults(String query);
+
+  /// No description provided for @laterAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Plus tard'**
+  String get laterAction;
+
   /// No description provided for @renameAction.
   ///
   /// In fr, this message translates to:

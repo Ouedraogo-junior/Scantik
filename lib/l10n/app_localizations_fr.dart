@@ -65,6 +65,123 @@ class AppLocalizationsFr extends AppLocalizations {
   String get addPagesAction => 'Ajouter des pages';
 
   @override
+  String get exportAction => 'Exporter en PDF';
+
+  @override
+  String get exportFileNameLabel => 'Nom du fichier';
+
+  @override
+  String get pdfPageFormatLabel => 'Format de page';
+
+  @override
+  String get pdfFormatA4 => 'A4';
+
+  @override
+  String get pdfFormatLetter => 'Lettre';
+
+  @override
+  String get pdfFormatAuto => 'Automatique';
+
+  @override
+  String get pdfQualityLabel => 'Qualité';
+
+  @override
+  String get pdfQualityHigh => 'Haute';
+
+  @override
+  String get pdfQualityMedium => 'Moyenne';
+
+  @override
+  String get pdfQualityLow => 'Basse';
+
+  @override
+  String get pdfQualityHighHint =>
+      'Images d\'origine, netteté maximale, fichier plus lourd.';
+
+  @override
+  String get pdfQualityMediumHint => 'Bon compromis entre netteté et poids.';
+
+  @override
+  String get pdfQualityLowHint => 'Fichier le plus léger, un peu moins net.';
+
+  @override
+  String get shareAction => 'Partager';
+
+  @override
+  String get creatingPdf => 'Création du PDF…';
+
+  @override
+  String get exportFailed => 'Le PDF n\'a pas pu être créé.';
+
+  @override
+  String get pdfSaved => 'PDF enregistré.';
+
+  @override
+  String get deleteDocumentTitle => 'Supprimer ce document ?';
+
+  @override
+  String deleteDocumentBody(String name) {
+    return '« $name » et toutes ses pages seront supprimés définitivement.';
+  }
+
+  @override
+  String get scanFailed =>
+      'Le scanner n\'a pas pu démarrer. Il a besoin des services Google Play à jour sur le téléphone.';
+
+  @override
+  String get genericError => 'Une erreur est survenue. Réessaie.';
+
+  @override
+  String get pdfEstimating => 'Calcul de la taille estimée…';
+
+  @override
+  String pdfEstimatedSize(String size) {
+    return 'Taille estimée : environ $size';
+  }
+
+  @override
+  String fileSizeKb(String value) {
+    return '$value Ko';
+  }
+
+  @override
+  String fileSizeMb(String value) {
+    return '$value Mo';
+  }
+
+  @override
+  String get searchAction => 'Rechercher';
+
+  @override
+  String get searchHint => 'Rechercher un document';
+
+  @override
+  String get closeSearchAction => 'Fermer la recherche';
+
+  @override
+  String get clearAction => 'Effacer';
+
+  @override
+  String get sortAction => 'Trier';
+
+  @override
+  String get sortNewest => 'Plus récents d\'abord';
+
+  @override
+  String get sortOldest => 'Plus anciens d\'abord';
+
+  @override
+  String get sortNameAsc => 'Nom (A → Z)';
+
+  @override
+  String noSearchResults(String query) {
+    return 'Aucun document ne correspond à « $query ».';
+  }
+
+  @override
+  String get laterAction => 'Plus tard';
+
+  @override
   String get renameAction => 'Renommer';
 
   @override

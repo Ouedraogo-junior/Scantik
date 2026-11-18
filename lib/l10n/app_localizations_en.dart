@@ -65,6 +65,124 @@ class AppLocalizationsEn extends AppLocalizations {
   String get addPagesAction => 'Add pages';
 
   @override
+  String get exportAction => 'Export as PDF';
+
+  @override
+  String get exportFileNameLabel => 'File name';
+
+  @override
+  String get pdfPageFormatLabel => 'Page format';
+
+  @override
+  String get pdfFormatA4 => 'A4';
+
+  @override
+  String get pdfFormatLetter => 'Letter';
+
+  @override
+  String get pdfFormatAuto => 'Automatic';
+
+  @override
+  String get pdfQualityLabel => 'Quality';
+
+  @override
+  String get pdfQualityHigh => 'High';
+
+  @override
+  String get pdfQualityMedium => 'Medium';
+
+  @override
+  String get pdfQualityLow => 'Low';
+
+  @override
+  String get pdfQualityHighHint =>
+      'Original images, maximum sharpness, larger file.';
+
+  @override
+  String get pdfQualityMediumHint =>
+      'A good balance between sharpness and size.';
+
+  @override
+  String get pdfQualityLowHint => 'Smallest file, slightly less sharp.';
+
+  @override
+  String get shareAction => 'Share';
+
+  @override
+  String get creatingPdf => 'Creating the PDF…';
+
+  @override
+  String get exportFailed => 'The PDF could not be created.';
+
+  @override
+  String get pdfSaved => 'PDF saved.';
+
+  @override
+  String get deleteDocumentTitle => 'Delete this document?';
+
+  @override
+  String deleteDocumentBody(String name) {
+    return '“$name” and all its pages will be permanently deleted.';
+  }
+
+  @override
+  String get scanFailed =>
+      'The scanner could not start. It needs up-to-date Google Play services on the phone.';
+
+  @override
+  String get genericError => 'Something went wrong. Please try again.';
+
+  @override
+  String get pdfEstimating => 'Estimating the size…';
+
+  @override
+  String pdfEstimatedSize(String size) {
+    return 'Estimated size: about $size';
+  }
+
+  @override
+  String fileSizeKb(String value) {
+    return '$value KB';
+  }
+
+  @override
+  String fileSizeMb(String value) {
+    return '$value MB';
+  }
+
+  @override
+  String get searchAction => 'Search';
+
+  @override
+  String get searchHint => 'Search documents';
+
+  @override
+  String get closeSearchAction => 'Close search';
+
+  @override
+  String get clearAction => 'Clear';
+
+  @override
+  String get sortAction => 'Sort';
+
+  @override
+  String get sortNewest => 'Newest first';
+
+  @override
+  String get sortOldest => 'Oldest first';
+
+  @override
+  String get sortNameAsc => 'Name (A → Z)';
+
+  @override
+  String noSearchResults(String query) {
+    return 'No document matches “$query”.';
+  }
+
+  @override
+  String get laterAction => 'Later';
+
+  @override
   String get renameAction => 'Rename';
 
   @override

@@ -8,6 +8,7 @@ import 'package:scantik/data/local/app_database.dart';
 import 'package:scantik/data/local/database_provider.dart';
 import 'package:scantik/features/document/page_viewer_screen.dart';
 import 'package:scantik/domain/services/scan_service.dart';
+import 'package:scantik/features/document/export_flow.dart';
 
 class DocumentScreen extends ConsumerWidget {
   const DocumentScreen({super.key, required this.documentId});
@@ -40,6 +41,13 @@ class DocumentScreen extends ConsumerWidget {
           appBar: AppBar(
             title: Text(doc.name),
             actions: [
+              IconButton(
+                tooltip: l10n.exportAction,
+                icon: const Icon(Icons.picture_as_pdf_outlined),
+                onPressed: (pages.value ?? const <ScanPage>[]).isEmpty
+                    ? null
+                    : () => exportDocumentAsPdf(context, ref, doc),
+              ),
               IconButton(
                 tooltip: l10n.renameAction,
                 icon: const Icon(Icons.edit_outlined),
@@ -92,16 +100,26 @@ class DocumentScreen extends ConsumerWidget {
   }
 
   Future<void> _addPages(BuildContext context, WidgetRef ref) async {
+    final l10n = context.l10n;
     final repository = ref.read(documentRepositoryProvider);
     final scanService = ref.read(scanServiceProvider);
     final messenger = ScaffoldMessenger.of(context);
+
+    final List<String> images;
     try {
-      final images = await scanService.scan();
-      if (images.isEmpty) return; // Scan annulé : rien à faire.
+      images = await scanService.scan();
+    } catch (error, stackTrace) {
+      debugPrint('Scan : $error\n$stackTrace');
+      messenger.showSnackBar(SnackBar(content: Text(l10n.scanFailed)));
+      return;
+    }
+    if (images.isEmpty) return; // Scan annulé : rien à faire.
+
+    try {
       await repository.addPages(documentId, images);
-    } catch (error) {
-      // Message brut provisoire, comme sur l'accueil : on le traduira plus tard.
-      messenger.showSnackBar(SnackBar(content: Text('$error')));
+    } catch (error, stackTrace) {
+      debugPrint('Ajout de pages : $error\n$stackTrace');
+      messenger.showSnackBar(SnackBar(content: Text(l10n.genericError)));
     }
   }
 
