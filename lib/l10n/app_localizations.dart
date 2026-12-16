@@ -293,13 +293,13 @@ abstract class AppLocalizations {
   /// No description provided for @scanFailed.
   ///
   /// In fr, this message translates to:
-  /// **'Le scanner n\'a pas pu démarrer. Il a besoin des services Google Play à jour sur le téléphone.'**
+  /// **'Le scanner n\'a pas pu démarrer. Vérifiez la connexion internet (nécessaire à la première utilisation) et les services Google Play. Les téléphones de moins de 1,7 Go de RAM ne sont pas pris en charge.'**
   String get scanFailed;
 
   /// No description provided for @genericError.
   ///
   /// In fr, this message translates to:
-  /// **'Une erreur est survenue. Réessaie.'**
+  /// **'Une erreur est survenue. Réessayez.'**
   String get genericError;
 
   /// No description provided for @pdfEstimating.
@@ -421,6 +421,12 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Donner votre avis sur le Play Store'**
   String get rateAppSubtitle;
+
+  /// No description provided for @privacyPolicyTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Politique de confidentialité'**
+  String get privacyPolicyTitle;
 
   /// No description provided for @licensesTitle.
   ///

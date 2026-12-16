@@ -126,10 +126,10 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get scanFailed =>
-      'Le scanner n\'a pas pu démarrer. Il a besoin des services Google Play à jour sur le téléphone.';
+      'Le scanner n\'a pas pu démarrer. Vérifiez la connexion internet (nécessaire à la première utilisation) et les services Google Play. Les téléphones de moins de 1,7 Go de RAM ne sont pas pris en charge.';
 
   @override
-  String get genericError => 'Une erreur est survenue. Réessaie.';
+  String get genericError => 'Une erreur est survenue. Réessayez.';
 
   @override
   String get pdfEstimating => 'Calcul de la taille estimée…';
@@ -199,6 +199,9 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get rateAppSubtitle => 'Donner votre avis sur le Play Store';
+
+  @override
+  String get privacyPolicyTitle => 'Politique de confidentialité';
 
   @override
   String get licensesTitle => 'Licences open source';

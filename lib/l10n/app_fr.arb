@@ -66,8 +66,8 @@
       }
     }
   },
-  "scanFailed": "Le scanner n'a pas pu démarrer. Il a besoin des services Google Play à jour sur le téléphone.",
-  "genericError": "Une erreur est survenue. Réessaie.",
+  "scanFailed": "Le scanner n'a pas pu démarrer. Vérifiez la connexion internet (nécessaire à la première utilisation) et les services Google Play. Les téléphones de moins de 1,7 Go de RAM ne sont pas pris en charge.",
+  "genericError": "Une erreur est survenue. Réessayez.",
   "pdfEstimating": "Calcul de la taille estimée…",
   "pdfEstimatedSize": "Taille estimée : environ {size}",
   "@pdfEstimatedSize": {
@@ -116,6 +116,7 @@
   "settingsAbout": "À propos",
   "rateAppTitle": "Noter Scantik",
   "rateAppSubtitle": "Donner votre avis sur le Play Store",
+  "privacyPolicyTitle": "Politique de confidentialité",
   "licensesTitle": "Licences open source",
   "aboutDeveloperTitle": "Développé par",
   "renameAction": "Renommer",

@@ -3,6 +3,27 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:scantik/core/l10n/l10n_extension.dart';
 import 'package:scantik/features/rating/rating_prompt.dart';
 import 'package:scantik/features/settings/settings_controller.dart';
+import 'package:url_launcher/url_launcher.dart';
+
+// À REMPLACER par l'adresse de votre page sur votre domaine.
+const _privacyPolicyUrl = 'https://fasodev.com/scantik/confidentialite.html';
+
+Future<void> _openPrivacyPolicy(BuildContext context) async {
+  final l10n = context.l10n;
+  final messenger = ScaffoldMessenger.of(context);
+  var opened = false;
+  try {
+    opened = await launchUrl(
+      Uri.parse(_privacyPolicyUrl),
+      mode: LaunchMode.externalApplication,
+    );
+  } catch (error, stackTrace) {
+    debugPrint('Confidentialité : $error\n$stackTrace');
+  }
+  if (!opened) {
+    messenger.showSnackBar(SnackBar(content: Text(l10n.genericError)));
+  }
+}
 
 class SettingsScreen extends ConsumerWidget {
   const SettingsScreen({super.key});
@@ -63,6 +84,11 @@ class SettingsScreen extends ConsumerWidget {
             title: Text(l10n.rateAppTitle),
             subtitle: Text(l10n.rateAppSubtitle),
             onTap: () => openRatingPage(context),
+          ),
+          ListTile(
+            leading: const Icon(Icons.privacy_tip_outlined),
+            title: Text(l10n.privacyPolicyTitle),
+            onTap: () => _openPrivacyPolicy(context),
           ),
           ListTile(
             leading: const Icon(Icons.description_outlined),

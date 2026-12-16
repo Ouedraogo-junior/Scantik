@@ -127,7 +127,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get scanFailed =>
-      'The scanner could not start. It needs up-to-date Google Play services on the phone.';
+      'The scanner could not start. Check your internet connection (needed on first use) and Google Play services. Phones with less than 1.7 GB of RAM are not supported.';
 
   @override
   String get genericError => 'Something went wrong. Please try again.';
@@ -200,6 +200,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get rateAppSubtitle => 'Share your opinion on the Play Store';
+
+  @override
+  String get privacyPolicyTitle => 'Privacy policy';
 
   @override
   String get licensesTitle => 'Open source licenses';
