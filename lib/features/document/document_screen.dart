@@ -9,6 +9,7 @@ import 'package:scantik/data/local/database_provider.dart';
 import 'package:scantik/features/document/page_viewer_screen.dart';
 import 'package:scantik/domain/services/scan_service.dart';
 import 'package:scantik/features/document/export_flow.dart';
+import 'package:scantik/features/document/rename_dialog.dart';
 
 class DocumentScreen extends ConsumerWidget {
   const DocumentScreen({super.key, required this.documentId});
@@ -51,7 +52,7 @@ class DocumentScreen extends ConsumerWidget {
               IconButton(
                 tooltip: l10n.renameAction,
                 icon: const Icon(Icons.edit_outlined),
-                onPressed: () => _rename(context, ref, doc),
+                onPressed: () => renameDocument(context, ref, doc),
               ),
             ],
           ),
@@ -123,19 +124,19 @@ class DocumentScreen extends ConsumerWidget {
     }
   }
 
-  Future<void> _rename(
-    BuildContext context,
-    WidgetRef ref,
-    ScanDocument doc,
-  ) async {
-    final repository = ref.read(documentRepositoryProvider);
-    final newName = await showDialog<String>(
-      context: context,
-      builder: (context) => _RenameDialog(initialName: doc.name),
-    );
-    if (newName == null) return;
-    await repository.rename(doc.id, newName);
-  }
+  // Future<void> _rename(
+  //   BuildContext context,
+  //   WidgetRef ref,
+  //   ScanDocument doc,
+  // ) async {
+  //   final repository = ref.read(documentRepositoryProvider);
+  //   final newName = await showDialog<String>(
+  //     context: context,
+  //     builder: (context) => _RenameDialog(initialName: doc.name),
+  //   );
+  //   if (newName == null) return;
+  //   await repository.rename(doc.id, newName);
+  // }
 
   Future<void> _deletePage(
     BuildContext context,

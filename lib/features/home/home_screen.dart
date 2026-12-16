@@ -10,6 +10,9 @@ import 'package:scantik/data/local/database_provider.dart';
 import 'package:scantik/domain/services/scan_service.dart';
 import 'package:scantik/features/home/document_list.dart';
 import 'package:scantik/features/document/export_flow.dart';
+import 'package:scantik/features/document/rename_dialog.dart';
+
+enum _DocumentAction { export, rename, delete }
 
 class HomeScreen extends ConsumerStatefulWidget {
   const HomeScreen({super.key});
@@ -88,6 +91,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                   title: Text(doc.name),
                   subtitle: Text(l10n.pagesCount(doc.pageCount)),
                   onTap: () => context.push('/document/${doc.id}'),
+                  onLongPress: () => _showActions(doc),
                   trailing: IconButton(
                     tooltip: l10n.deleteAction,
                     icon: const Icon(Icons.delete_outline),
@@ -215,6 +219,60 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     final doc = await repository.watchDocument(documentId).first;
     if (doc == null || !mounted) return;
     await exportDocumentAsPdf(context, ref, doc, afterScan: true);
+  }
+
+  Future<void> _showActions(ScanDocument doc) async {
+    final l10n = context.l10n;
+    final action = await showModalBottomSheet<_DocumentAction>(
+      context: context,
+      showDragHandle: true,
+      builder: (context) => SafeArea(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            ListTile(
+              title: Text(
+                doc.name,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: Theme.of(context).textTheme.titleMedium,
+              ),
+              subtitle: Text(l10n.pagesCount(doc.pageCount)),
+            ),
+            const Divider(height: 1),
+            ListTile(
+              leading: const Icon(Icons.picture_as_pdf_outlined),
+              title: Text(l10n.exportAction),
+              enabled: doc.pageCount > 0,
+              onTap: () => Navigator.of(context).pop(_DocumentAction.export),
+            ),
+            ListTile(
+              leading: const Icon(Icons.edit_outlined),
+              title: Text(l10n.renameAction),
+              onTap: () => Navigator.of(context).pop(_DocumentAction.rename),
+            ),
+            ListTile(
+              leading: Icon(
+                Icons.delete_outline,
+                color: Theme.of(context).colorScheme.error,
+              ),
+              title: Text(l10n.deleteAction),
+              onTap: () => Navigator.of(context).pop(_DocumentAction.delete),
+            ),
+          ],
+        ),
+      ),
+    );
+    if (action == null || !mounted) return;
+
+    switch (action) {
+      case _DocumentAction.export:
+        await exportDocumentAsPdf(context, ref, doc);
+      case _DocumentAction.rename:
+        await renameDocument(context, ref, doc);
+      case _DocumentAction.delete:
+        await _confirmDelete(doc);
+    }
   }
 
   Future<void> _confirmDelete(ScanDocument doc) async {

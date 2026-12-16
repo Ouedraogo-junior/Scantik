@@ -182,6 +182,31 @@ class AppLocalizationsFr extends AppLocalizations {
   String get laterAction => 'Plus tard';
 
   @override
+  String get ratingTitle => 'Notez Scantik';
+
+  @override
+  String get ratingBody =>
+      'Scantik est gratuit et sans limite. Votre note sur le Play Store nous aide à le faire connaître.';
+
+  @override
+  String get ratingAction => 'Noter l\'application';
+
+  @override
+  String get settingsAbout => 'À propos';
+
+  @override
+  String get rateAppTitle => 'Noter Scantik';
+
+  @override
+  String get rateAppSubtitle => 'Donner votre avis sur le Play Store';
+
+  @override
+  String get licensesTitle => 'Licences open source';
+
+  @override
+  String get aboutDeveloperTitle => 'Développé par';
+
+  @override
   String get renameAction => 'Renommer';
 
   @override

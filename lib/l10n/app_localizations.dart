@@ -386,6 +386,54 @@ abstract class AppLocalizations {
   /// **'Plus tard'**
   String get laterAction;
 
+  /// No description provided for @ratingTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Notez Scantik'**
+  String get ratingTitle;
+
+  /// No description provided for @ratingBody.
+  ///
+  /// In fr, this message translates to:
+  /// **'Scantik est gratuit et sans limite. Votre note sur le Play Store nous aide à le faire connaître.'**
+  String get ratingBody;
+
+  /// No description provided for @ratingAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Noter l\'application'**
+  String get ratingAction;
+
+  /// No description provided for @settingsAbout.
+  ///
+  /// In fr, this message translates to:
+  /// **'À propos'**
+  String get settingsAbout;
+
+  /// No description provided for @rateAppTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Noter Scantik'**
+  String get rateAppTitle;
+
+  /// No description provided for @rateAppSubtitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Donner votre avis sur le Play Store'**
+  String get rateAppSubtitle;
+
+  /// No description provided for @licensesTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Licences open source'**
+  String get licensesTitle;
+
+  /// No description provided for @aboutDeveloperTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Développé par'**
+  String get aboutDeveloperTitle;
+
   /// No description provided for @renameAction.
   ///
   /// In fr, this message translates to:

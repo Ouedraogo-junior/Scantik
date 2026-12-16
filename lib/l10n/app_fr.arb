@@ -110,6 +110,14 @@
       }
     }
   },
+  "ratingTitle": "Notez Scantik",
+  "ratingBody": "Scantik est gratuit et sans limite. Votre note sur le Play Store nous aide à le faire connaître.",
+  "ratingAction": "Noter l'application",
+  "settingsAbout": "À propos",
+  "rateAppTitle": "Noter Scantik",
+  "rateAppSubtitle": "Donner votre avis sur le Play Store",
+  "licensesTitle": "Licences open source",
+  "aboutDeveloperTitle": "Développé par",
   "renameAction": "Renommer",
   "renameDialogTitle": "Renommer le document",
   "documentNameLabel": "Nom du document",

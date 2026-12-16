@@ -12,6 +12,7 @@ import 'package:scantik/domain/services/pdf_service.dart';
 import 'package:scantik/features/document/export_dialog.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:flutter_file_dialog/flutter_file_dialog.dart';
+import 'package:scantik/features/rating/rating_prompt.dart';
 
 /// Parcours d'export : choix des options, création du PDF, puis partage.
 Future<void> exportDocumentAsPdf(
@@ -93,23 +94,29 @@ Future<void> exportDocumentAsPdf(
     return;
   }
 
-  try {
-    switch (options.action) {
-      case ExportAction.share:
-        await SharePlus.instance.share(
-          ShareParams(files: [XFile(createdPath, mimeType: 'application/pdf')]),
-        );
-      case ExportAction.save:
-        final savedTo = await FlutterFileDialog.saveFile(
-          params: SaveFileDialogParams(sourceFilePath: createdPath),
-        );
-        // null : la fenêtre a été fermée sans enregistrer.
-        if (savedTo != null) {
-          messenger.showSnackBar(SnackBar(content: Text(l10n.pdfSaved)));
-        }
+    var exported = false;
+    try {
+      switch (options.action) {
+        case ExportAction.share:
+          final result = await SharePlus.instance.share(
+            ShareParams(files: [XFile(createdPath, mimeType: 'application/pdf')]),
+          );
+          exported = result.status != ShareResultStatus.dismissed;
+        case ExportAction.save:
+          final savedTo = await FlutterFileDialog.saveFile(
+            params: SaveFileDialogParams(sourceFilePath: createdPath),
+          );
+          // null : la fenêtre a été fermée sans enregistrer.
+          if (savedTo != null) {
+            exported = true;
+            messenger.showSnackBar(SnackBar(content: Text(l10n.pdfSaved)));
+          }
+      }
+    } catch (error, stackTrace) {
+      debugPrint('Sortie PDF : $error\n$stackTrace');
+      messenger.showSnackBar(SnackBar(content: Text(l10n.exportFailed)));
     }
-  } catch (error, stackTrace) {
-    debugPrint('Sortie PDF : $error\n$stackTrace');
-    messenger.showSnackBar(SnackBar(content: Text(l10n.exportFailed)));
-  }
+
+    // Après un export réussi, on propose parfois de noter l'application.
+    if (exported && context.mounted) await maybeAskForRating(context);
 }

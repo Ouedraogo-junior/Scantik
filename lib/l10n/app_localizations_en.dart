@@ -183,6 +183,31 @@ class AppLocalizationsEn extends AppLocalizations {
   String get laterAction => 'Later';
 
   @override
+  String get ratingTitle => 'Rate Scantik';
+
+  @override
+  String get ratingBody =>
+      'Scantik is free and unlimited. Your rating on the Play Store helps us spread the word.';
+
+  @override
+  String get ratingAction => 'Rate the app';
+
+  @override
+  String get settingsAbout => 'About';
+
+  @override
+  String get rateAppTitle => 'Rate Scantik';
+
+  @override
+  String get rateAppSubtitle => 'Share your opinion on the Play Store';
+
+  @override
+  String get licensesTitle => 'Open source licenses';
+
+  @override
+  String get aboutDeveloperTitle => 'Developed by';
+
+  @override
   String get renameAction => 'Rename';
 
   @override

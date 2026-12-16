@@ -25,6 +25,7 @@ class ScantikApp extends ConsumerWidget {
     final settings = ref.watch(settingsProvider);
 
     return MaterialApp.router(
+      debugShowCheckedModeBanner: false,
       onGenerateTitle: (context) => AppLocalizations.of(context)!.appName,
       theme: AppTheme.light(),
       darkTheme: AppTheme.dark(),

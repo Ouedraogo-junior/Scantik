@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:scantik/core/l10n/l10n_extension.dart';
+import 'package:scantik/features/rating/rating_prompt.dart';
 import 'package:scantik/features/settings/settings_controller.dart';
 
 class SettingsScreen extends ConsumerWidget {
@@ -49,6 +50,27 @@ class SettingsScreen extends ConsumerWidget {
             label: l10n.themeDark,
             selected: settings.themeMode == ThemeMode.dark,
             onTap: () => controller.setThemeMode(ThemeMode.dark),
+          ),
+          const Divider(height: 32),
+          _SectionTitle(l10n.settingsAbout),
+          ListTile(
+            leading: const Icon(Icons.business_outlined),
+            title: Text(l10n.aboutDeveloperTitle),
+            subtitle: const Text('fasodev'),
+          ),
+          ListTile(
+            leading: const Icon(Icons.star_outline),
+            title: Text(l10n.rateAppTitle),
+            subtitle: Text(l10n.rateAppSubtitle),
+            onTap: () => openRatingPage(context),
+          ),
+          ListTile(
+            leading: const Icon(Icons.description_outlined),
+            title: Text(l10n.licensesTitle),
+            onTap: () => showLicensePage(
+              context: context,
+              applicationName: l10n.appName,
+            ),
           ),
         ],
       ),
